@@ -1,14 +1,14 @@
 import "./App.css";
+import Banner from "./components/banner";
+import FormEvents from "./components/form-events";
+import Header from "./components/header";
 
 function App() {
   return (
     <main>
-      <header>
-        <img src="/logo.png" alt="" />
-      </header>
-      <section>
-        <img src="/banner.png" alt="" />
-      </section>
+      <Header />
+      <Banner />
+      <FormEvents />
     </main>
   );
 }
