@@ -7,7 +7,7 @@ import Select from "./select";
 
 export default function FormEvents() {
   return (
-    <form className="flex flex-col gap-8 bg-zinc-700 py-8 px-7 rounded-2xl w-sm max-w-[90%] my-16 mx-auto">
+    <form className="flex flex-col gap-8 bg-zinc-700 py-8 px-7 rounded-2xl w-sm max-w-[90%] mt-16 mx-auto">
       <FormTitle>Preencha para criar um evento</FormTitle>
       <div className="w-full flex flex-col items-center justify-center gap-4">
         <FormFieldset>
