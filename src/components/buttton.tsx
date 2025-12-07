@@ -6,11 +6,11 @@ interface IButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 export default function Button({ children, ...props }: IButtonProps) {
   return (
-    <Button
+    <button
       className="font-semibold text-base hover:opacity-80 cursor-pointer py-2 px-4 bg-emerald-400 rounded-lg border-none"
       {...props}
     >
       {children}
-    </Button>
+    </button>
   );
 }
