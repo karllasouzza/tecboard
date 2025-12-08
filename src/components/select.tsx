@@ -13,6 +13,7 @@ export default function Select({ items, className, ...props }: ISelectProps) {
       }
       {...props}
     >
+      <option value="" disabled>Selecione uma opção</option>
       {items.map((item) => (
         <option key={item} value={item}>
           {item}

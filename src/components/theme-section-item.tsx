@@ -1,17 +1,15 @@
 import React from "react";
+import type { IEvent } from "../types/events.types";
 
 interface IThemeSectionItemProps {
   title: string;
-  items: {
-    img: string;
-    category: string;
-    data: string;
-    title: string;
-    description: string;
-  }[];
+  items: IEvent[];
 }
 
-export default function ThemeSectionItem({ title, items }: IThemeSectionItemProps) {
+export default function ThemeSectionItem({
+  title,
+  items,
+}: IThemeSectionItemProps) {
   return (
     <section className="flex flex-col gap-8 max-w-[1200] w-full">
       <h4 className="font-semibold text-xl uppercase orbitron text-white">
@@ -34,7 +32,13 @@ export default function ThemeSectionItem({ title, items }: IThemeSectionItemProp
                 </p>
               </div>
               <div className="px-4 py-6 flex flex-col gap-2">
-                <p className="text-sm font-normal text-white">{item.data}</p>
+                <p className="text-sm font-normal text-white">
+                  {item.date
+                    ? item.date.toLocaleString("pt-BR", {
+                        dateStyle: "long",
+                      })
+                    : "Data não disponível"}
+                </p>
                 <h3 className="orbitron font-bold text-2xl text-white">
                   {item.title}
                 </h3>
